@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://4001802718.github.io/Professional-Repair/sitemap.xml
